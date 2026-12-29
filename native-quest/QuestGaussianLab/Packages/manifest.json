@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "com.psilab.splatxr": "https://github.com/splatxr/SplatXR.git?path=/SplatXRToolkit#59d7bca2c6797bbc63293f22d97268c7514b262e",
+    "com.unity.xr.management": "4.7.0",
+    "com.unity.xr.openxr": "1.19.0",
+    "com.unity.xr.legacyinputhelpers": "2.1.10",
+    "com.unity.modules.xr": "1.0.0",
+    "com.unity.modules.vr": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.collections": "2.6.3"
+  }
+}
